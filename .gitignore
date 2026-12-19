@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.gemini/
+.superpowers/
+!skills/
+!skills/**
